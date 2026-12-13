@@ -1,5 +1,9 @@
 # Semana 2 — Taller práctico de POO
 
+**Estudiante:** Kevin Salazar  
+**Asignatura:** 2627 - PROGRAMACIÓN ORIENTADA A OBJETOS (C) -- UEA-L-UFB-030-C  
+**Docente:** Ing. Edwin Gustavo Fernández Sánchez, Mgs.
+
 ## Descripción
 
 Este ejercicio práctico aplica los conceptos iniciales de la Programación Orientada a Objetos mediante la representación de un jugador de **Counter-Strike 1.6**.

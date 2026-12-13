@@ -1,4 +1,7 @@
-# Programación Orientada a Objetos (POO)
+# 2627 - PROGRAMACIÓN ORIENTADA A OBJETOS (C) -- UEA-L-UFB-030-C
+
+**Estudiante:** Kevin Salazar  
+**Docente:** Ing. Edwin Gustavo Fernández Sánchez, Mgs.
 
 Repositorio académico de la asignatura **Programación Orientada a Objetos** de la carrera de Ingeniería en Tecnologías de la Información y Comunicación (TICs) de la Universidad Estatal Amazónica.
 

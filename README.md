@@ -28,7 +28,9 @@ Aquí se organizan las actividades, ejercicios y evidencias desarrolladas durant
 
 ## Tecnologías y herramientas
 
-- **Lenguaje:** Python 3.
+- **Lenguaje de programación:** Python 3.
+- **Editor de código:** Visual Studio Code.
+- **Asistente de IA:** ChatGPT, como apoyo para el aprendizaje, la resolución de dudas y la documentación.
 - **Control de versiones:** Git.
 - **Repositorio remoto:** GitHub.
 

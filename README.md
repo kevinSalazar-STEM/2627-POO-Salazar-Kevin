@@ -15,16 +15,27 @@ Aquí se organizan las actividades, ejercicios y evidencias desarrolladas durant
 ├── AGENTS.md
 └── Parcial 1/
     ├── README.md
-    └── Semana 2/
+    ├── Semana 2/
+    │   ├── README.md
+    │   └── jugador.py
+    └── Semana 3/
         ├── README.md
-        └── jugador.py
+        ├── programacion_tradicional/
+        │   └── tradicional.py
+        └── programacion_poo/
+            ├── main.py
+            └── mascota.py
 ```
 
 ## Contenido
 
 - **[Parcial 1](Parcial%201/README.md):** índice de actividades del primer parcial.
-- **[Semana 2](Parcial%201/Semana%202/README.md):** descripción del taller práctico de clases y objetos.
-- **[jugador.py](Parcial%201/Semana%202/jugador.py):** código fuente del ejercicio.
+- **[Semana 2](Parcial%201/Semana%202/README.md):** taller práctico de clases y objetos mediante la representación de un jugador de Counter-Strike 1.6.
+  - [Código fuente: jugador.py](Parcial%201/Semana%202/jugador.py).
+- **[Semana 3](Parcial%201/Semana%203/README.md):** comparación entre Programación Tradicional y Programación Orientada a Objetos mediante un sistema de gestión de mascotas.
+  - [Programa tradicional](Parcial%201/Semana%203/programacion_tradicional/tradicional.py).
+  - [Programa principal POO](Parcial%201/Semana%203/programacion_poo/main.py).
+  - [Clase Mascota](Parcial%201/Semana%203/programacion_poo/mascota.py).
 
 ## Tecnologías y herramientas
 
